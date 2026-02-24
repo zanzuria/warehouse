@@ -1,0 +1,26 @@
+[
+  {
+    "id": "p1",
+    "name": "Widget A",
+    "sku": "WID-A",
+    "unit": "pcs",
+    "productionCost": 10.5,
+    "packagingPrice": 1.25
+  },
+  {
+    "id": "p2",
+    "name": "Widget B",
+    "sku": "WID-B",
+    "unit": "box",
+    "productionCost": 22,
+    "packagingPrice": 2.8
+  },
+  {
+    "id": "p3",
+    "name": "Bulk Material",
+    "sku": "BULK-01",
+    "unit": "kg",
+    "productionCost": 4.2,
+    "packagingPrice": 0.65
+  }
+]

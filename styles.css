@@ -1,0 +1,140 @@
+:root {
+  font-family: Arial, sans-serif;
+  color-scheme: light;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: #f5f7fb;
+  color: #1f2937;
+}
+
+.container {
+  width: 100%;
+  margin: 0;
+  padding: 1.25rem;
+}
+
+.container-wide {
+  max-width: none;
+}
+
+.subtitle { color: #4b5563; }
+
+nav { margin-bottom: 1rem; }
+nav a { color: #1d4ed8; text-decoration: none; }
+
+.panel {
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 1rem;
+}
+
+.card-grid {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+}
+
+.card {
+  display: block;
+  text-decoration: none;
+  color: inherit;
+  background: white;
+  border: 1px solid #dbeafe;
+  border-radius: 8px;
+  padding: 1rem;
+}
+
+.split-layout {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: minmax(280px, 1fr) minmax(0, 2fr);
+  align-items: start;
+}
+
+.split-side,
+.split-main {
+  display: grid;
+  gap: 1rem;
+}
+
+.form-grid {
+  display: grid;
+  gap: 0.75rem;
+}
+
+label {
+  display: grid;
+  gap: 0.35rem;
+  font-weight: 600;
+}
+
+input, select, button {
+  font: inherit;
+  padding: 0.5rem 0.6rem;
+}
+
+.form-actions {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+button {
+  background: #1d4ed8;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+button.secondary {
+  background: #6b7280;
+}
+
+.hidden { display: none; }
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th, td {
+  text-align: left;
+  padding: 0.5rem;
+  border-bottom: 1px solid #e5e7eb;
+  vertical-align: top;
+}
+
+.action-btn {
+  margin-right: 0.35rem;
+  margin-bottom: 0.25rem;
+  padding: 0.3rem 0.5rem;
+  font-size: 0.9rem;
+}
+
+.action-btn.delete { background: #dc2626; }
+
+.status-text {
+  min-height: 1.25rem;
+  margin: 0.5rem 0 0;
+  color: #374151;
+}
+
+.status-text[data-state="error"] {
+  color: #b91c1c;
+}
+
+.status-text[data-state="success"] {
+  color: #166534;
+}
+
+@media (max-width: 900px) {
+  .split-layout {
+    grid-template-columns: 1fr;
+  }
+}
