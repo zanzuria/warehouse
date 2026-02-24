@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Warehouse Demo App</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="container">
+      <h1>Warehouse Demo App</h1>
+      <p class="subtitle">Choose a page to manage your demo inventory data.</p>
+
+      <section class="panel backup-panel">
+        <h2>Backup / Restore</h2>
+        <div class="form-actions">
+          <button type="button" id="export-json-btn">שמירה (JSON)</button>
+          <button type="button" id="import-json-btn" class="secondary">טעינה (JSON)</button>
+          <input id="import-json-input" type="file" accept="application/json" class="hidden" />
+        </div>
+        <p id="backup-status" class="status-text"></p>
+      </section>
+      <div class="card-grid">
+        <a class="card" href="products.html">
+          <h2>Product Types</h2>
+          <p>Create, edit, and delete product records.</p>
+        </a>
+        <a class="card" href="stock.html">
+          <h2>Stock Entries</h2>
+          <p>Add stock entries with quantity and date.</p>
+        </a>
+      </div>
+    </main>
+      <script type="module" src="scripts/backup-controls.js"></script>
+  </body>
+</html>

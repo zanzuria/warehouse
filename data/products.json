@@ -1,0 +1,5 @@
+[
+  { "id": "p1", "name": "Widget A", "sku": "WID-A", "unit": "pcs" },
+  { "id": "p2", "name": "Widget B", "sku": "WID-B", "unit": "box" },
+  { "id": "p3", "name": "Bulk Material", "sku": "BULK-01", "unit": "kg" }
+]

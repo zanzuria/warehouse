@@ -1,0 +1,4 @@
+[
+  { "id": "s1", "productId": "p1", "quantity": 15, "date": "2026-01-15" },
+  { "id": "s2", "productId": "p3", "quantity": 40, "date": "2026-01-18" }
+]
