@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Stock Entries</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="container container-wide">
+      <nav><a href="index.html">← Home</a> | <a href="products.html">Product Types</a></nav>
+      <h1>Stock Entries</h1>
+      <p class="subtitle">Add, edit, and delete inventory entries using product demo data.</p>
+
+      <section class="split-layout">
+        <div class="split-side">
+          <section class="panel backup-panel">
+            <h2>Backup / Restore</h2>
+            <div class="form-actions">
+              <button type="button" id="export-json-btn">שמירה (JSON)</button>
+              <button type="button" id="import-json-btn" class="secondary">טעינה (JSON)</button>
+              <input id="import-json-input" type="file" accept="application/json" class="hidden" />
+            </div>
+            <p id="backup-status" class="status-text"></p>
+          </section>
+
+          <section class="panel">
+            <h2 id="stock-form-title">Add Stock Entry</h2>
+            <form id="stock-form" class="form-grid">
+              <input type="hidden" id="stock-id" />
+              <label>
+                Product
+                <select id="stock-product" required></select>
+              </label>
+              <label>
+                Quantity
+                <input id="stock-quantity" type="number" min="1" step="1" required />
+              </label>
+              <label>
+                Date
+                <input id="stock-date" type="date" required />
+              </label>
+              <div class="form-actions">
+                <button type="submit">Save Entry</button>
+                <button type="button" id="stock-cancel-btn" class="secondary hidden">Cancel Edit</button>
+              </div>
+            </form>
+          </section>
+        </div>
+
+        <section class="panel split-main">
+          <h2>Entries</h2>
+          <table>
+            <thead>
+              <tr>
+                <th>Date</th>
+                <th>Product</th>
+                <th>Unit</th>
+                <th>Quantity</th>
+                <th>Actions</th>
+              </tr>
+            </thead>
+            <tbody id="stock-table"></tbody>
+          </table>
+        </section>
+      </section>
+    </main>
+
+    <script type="module" src="scripts/stock.js"></script>
+    <script type="module" src="scripts/backup-controls.js"></script>
+  </body>
+</html>

@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Product Types</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="container container-wide">
+      <nav><a href="index.html">← Home</a> | <a href="stock.html">Stock Entries</a></nav>
+      <h1>Product Types</h1>
+      <p class="subtitle">Manage product types using demo JSON data.</p>
+
+      <section class="split-layout">
+        <div class="split-side">
+          <section class="panel backup-panel">
+            <h2>Backup / Restore</h2>
+            <div class="form-actions">
+              <button type="button" id="export-json-btn">שמירה (JSON)</button>
+              <button type="button" id="import-json-btn" class="secondary">טעינה (JSON)</button>
+              <input id="import-json-input" type="file" accept="application/json" class="hidden" />
+            </div>
+            <p id="backup-status" class="status-text"></p>
+          </section>
+
+          <section class="panel">
+            <h2 id="form-title">Create Product</h2>
+            <form id="product-form" class="form-grid">
+              <input type="hidden" id="product-id" />
+              <label>
+                Name
+                <input id="product-name" required maxlength="100" />
+              </label>
+              <label>
+                SKU
+                <input id="product-sku" required maxlength="50" />
+              </label>
+              <label>
+                Unit
+                <input id="product-unit" placeholder="pcs, box, kg..." required maxlength="20" />
+              </label>
+              <label>
+                Production Cost
+                <input id="product-production-cost" type="number" min="0" step="0.01" required />
+              </label>
+              <label>
+                Packaging Price
+                <input id="product-packaging-price" type="number" min="0" step="0.01" required />
+              </label>
+              <div class="form-actions">
+                <button type="submit" id="save-btn">Save Product</button>
+                <button type="button" id="cancel-btn" class="secondary hidden">Cancel Edit</button>
+              </div>
+            </form>
+          </section>
+        </div>
+
+        <section class="panel split-main">
+          <h2>Existing Products</h2>
+          <table>
+            <thead>
+              <tr>
+                <th>Name</th>
+                <th>SKU</th>
+                <th>Unit</th>
+                <th>Production Cost</th>
+                <th>Packaging Price</th>
+                <th>Actions</th>
+              </tr>
+            </thead>
+            <tbody id="products-table"></tbody>
+          </table>
+        </section>
+      </section>
+    </main>
+
+    <script type="module" src="scripts/products.js"></script>
+    <script type="module" src="scripts/backup-controls.js"></script>
+  </body>
+</html>
